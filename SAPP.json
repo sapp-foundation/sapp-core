@@ -1,0 +1,7 @@
+{
+  "name": "sapp-core",
+  "tier": 0,
+  "version": "0.1.0",
+  "description": "Foundational interfaces for the SAPP Protocol.",
+  "owner": "Lead Architect"
+}
